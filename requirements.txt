@@ -1,0 +1,8 @@
+
+streamlit
+google-genai
+python-dotenv
+pydantic
+opencv-python-headless
+webvtt-py
+pillow
